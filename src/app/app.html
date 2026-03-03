@@ -1,0 +1,14 @@
+ <div class="grid__wrapper">
+  <igx-grid #grid1 [data]="data" primaryKey="ProductID" [autoGenerate]="false" height="520px" width="100%"
+    [allowFiltering]="true" [locale]="'JA'" [filterStrategy]="strategy">
+    <igx-column field="OrderDate" header="Order Date" [pipeArgs]="formatDateOptions" [dataType]="'dateTime'"
+      width="150px">
+    </igx-column>
+    <igx-column field="ProductName" header="Product Name" width="250px">
+    </igx-column>
+    <igx-column field="UnitPrice" header="Unit Price" width="250px">
+    </igx-column>
+    <igx-column field="QuantityPerUnit" header="Quantity Per Unit" width="250px">
+    </igx-column>
+  </igx-grid>
+</div> 
